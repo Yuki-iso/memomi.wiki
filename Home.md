@@ -1,1 +1,7 @@
-Welcome to the memomi wiki!
+
+# Nipponthouden
+
+
+
+
+### By Jebb & Toine inc.
